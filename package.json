@@ -1,0 +1,16 @@
+{
+  "name": "battle-for-orlando-relay",
+  "version": "1.0.0",
+  "description": "Pairs Battle for Orlando players and passes their messages along. Runs no game logic.",
+  "main": "server.js",
+  "private": true,
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "ws": "^8.18.0"
+  }
+}
